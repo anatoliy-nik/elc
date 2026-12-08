@@ -1,0 +1,876 @@
+<!--
+  SEO-РЕКОМЕНДАЦИИ (для внедрения в CMS Bitrix)
+  ============================================================
+  Title: Земельный юрист (адвокат) в Санкт-Петербурге — услуги по земельным вопросам | Экспертная Юридическая Коллегия
+  Description: Земельный юрист (адвокат) в Санкт-Петербурге: сделки с землёй, приватизация и оформление прав, межевание и границы, аренда и выкуп участка, оспаривание кадастровой стоимости, земельные споры и представительство в суде. Консультация в ЭЮК.
+  H1: Земельный юрист (адвокат) в Санкт-Петербурге
+  URL: /advokat/zemelnye-spory/
+  Canonical: https://elc-spb.ru/advokat/zemelnye-spory/
+
+  Перед публикацией проверить:
+  1) Актуальный телефон/email.
+  2) Цены и условия (в таблице — средние ориентиры по рынку СПб).
+  3) Данные эксперта (при необходимости добавить номер в реестре/стаж из сертификатов).
+  4) Микроразметку BreadcrumbList на уровне шаблона CMS.
+-->
+
+<style>
+  .zem-page {
+    --brand-green: #1D3525;
+    --brand-green-dark: #101e15;
+    --brand-red: #921A1C;
+    --brand-red-dark: #7b0e0f;
+    --text: #23241F;
+    --muted: #656565;
+    --line: #EAEAEA;
+    --bg-soft: #f8f9fa;
+    --max: 1140px;
+    font-family: "Nunito", "Open Sans", Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  .zem-page *, .zem-page *::before, .zem-page *::after { box-sizing: border-box; }
+  .zem-page img { max-width: 100%; height: auto; }
+  .zem-page a { color: var(--brand-red); text-decoration: underline; text-decoration-color: rgba(146,26,28,.35); text-underline-offset: 3px; }
+  .zem-page a:hover { color: var(--brand-red-dark); }
+  .zem-page p { margin: 0 0 14px; }
+  .zem-page p:last-child { margin-bottom: 0; }
+
+  .zem-page .arp-container { width: 100%; max-width: var(--max); margin: 0 auto; }
+
+  /* Сброс списков от темы сайта (стрелки/маркеры шаблона) */
+  .zem-page ul, .zem-page ol { list-style-position: outside; }
+  .zem-page li { background-image: none; }
+  .zem-page li::before, .zem-page li::after { content: none !important; }
+  .zem-page ul.arp-check-list li::before { content: "" !important; }
+
+  /* Шапка страницы */
+  .zem-page .arp-head { padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+  .zem-page .arp-breadcrumbs { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+  .zem-page .arp-breadcrumbs a { color: var(--muted); text-decoration: none; }
+  .zem-page .arp-breadcrumbs a:hover { color: var(--brand-red); text-decoration: underline; }
+  .zem-page .arp-breadcrumbs span { margin: 0 8px; color: #999; }
+
+  .zem-page h1 {
+    margin: 0 0 16px;
+    font-size: clamp(30px, 4.4vw, 44px);
+    line-height: 1.2;
+    font-weight: 700;
+    color: var(--brand-green);
+  }
+  .zem-page .arp-lead {
+    margin: 0;
+    max-width: 920px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #3f3f3f;
+  }
+  .zem-page .arp-head-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+    align-items: center;
+  }
+  .zem-page .arp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 24px;
+    border-radius: 60px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all .25s ease;
+    border: 1px solid transparent;
+    cursor: pointer;
+    line-height: 1.2;
+  }
+  .zem-page .arp-btn-primary { background: var(--brand-red); color: #fff; border-color: var(--brand-red); }
+  .zem-page .arp-btn-primary:hover { background: var(--brand-red-dark); border-color: var(--brand-red-dark); color: #fff; }
+  .zem-page .arp-btn-outline { background: transparent; color: var(--brand-green); border-color: var(--brand-green); }
+  .zem-page .arp-btn-outline:hover { background: var(--brand-green); color: #fff; }
+  .zem-page .arp-head-phone { font-size: 15px; color: var(--muted); }
+  .zem-page .arp-head-phone a { font-weight: 700; color: var(--brand-green); text-decoration: none; white-space: nowrap; }
+  .zem-page .arp-head-phone a:hover { color: var(--brand-red); }
+
+  /* Краткое содержание */
+  .zem-page .arp-toc-wrap { padding: 28px 0 0; }
+  .zem-page .arp-toc {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--brand-green);
+    padding: 22px 24px;
+  }
+  .zem-page .arp-toc-title { margin: 0 0 14px; font-size: 18px; font-weight: 700; color: var(--brand-green); }
+  .zem-page .arp-toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 32px; list-style: decimal !important; }
+  .zem-page .arp-toc li { margin-bottom: 8px; break-inside: avoid; list-style: decimal !important; }
+  .zem-page .arp-toc a { color: #333; text-decoration: none; }
+  .zem-page .arp-toc a:hover { color: var(--brand-red); text-decoration: underline; }
+
+  /* Секции */
+  .zem-page .arp-section { padding: 48px 0; }
+  .zem-page .arp-section + .arp-section { border-top: 1px solid var(--line); }
+  .zem-page .arp-section-soft { background: var(--bg-soft); margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px; }
+  .zem-page h2 {
+    margin: 0 0 20px;
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.25;
+    color: var(--brand-green);
+    font-weight: 700;
+  }
+  .zem-page h3 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    line-height: 1.35;
+    color: var(--brand-green);
+    font-weight: 700;
+  }
+  .zem-page .arp-section-intro { max-width: 920px; margin-bottom: 24px; color: #3f3f3f; font-size: 17px; }
+
+  .zem-page .arp-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .zem-page .arp-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+  .zem-page .arp-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    padding: 24px;
+    height: 100%;
+  }
+  .zem-page .arp-card ul { margin: 0; padding-left: 20px; list-style: disc !important; }
+  .zem-page .arp-card ul.arp-check-list { padding-left: 0 !important; list-style: none !important; }
+  .zem-page .arp-card li { margin-bottom: 8px; list-style: disc !important; }
+  .zem-page .arp-card ul.arp-check-list li { list-style: none !important; }
+  .zem-page .arp-card li:last-child { margin-bottom: 0; }
+
+  .zem-page .arp-accent-box {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--brand-red);
+    padding: 20px 24px;
+    margin-top: 24px;
+    color: #3f3f3f;
+  }
+  .zem-page .arp-accent-box strong { color: var(--brand-green); }
+
+  .zem-page .arp-check-list { list-style: none !important; list-style-type: none !important; padding: 0 !important; margin: 0; }
+  .zem-page .arp-check-list li { list-style: none !important; list-style-type: none !important; position: relative; padding: 0 0 0 30px !important; margin: 0 0 10px 0 !important; background: none !important; }
+  .zem-page .arp-check-list li::marker { content: ""; display: none; }
+  .zem-page .arp-check-list li::before {
+    content: "" !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 0.35em !important;
+    width: 16px !important;
+    height: 16px !important;
+    margin: 0 !important;
+    background: none !important;
+    border: none !important;
+    transform: none !important;
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M2.5 8.5l3.4 3.4L13.5 4.3' fill='none' stroke='%23921A1C' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: 16px 16px !important;
+  }
+  .zem-page .arp-check-list li::after { content: none !important; display: none !important; }
+
+  /* Шаги */
+  .zem-page .arp-steps { display: grid; gap: 16px; }
+  .zem-page .arp-step { display: grid; grid-template-columns: 56px 1fr; gap: 16px; padding: 20px 24px; background: #fff; border: 1px solid var(--line); align-items: start; }
+  .zem-page .arp-step-num { width: 56px; height: 56px; border-radius: 50%; background: var(--brand-green); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; line-height: 1; }
+  .zem-page .arp-step h3 { margin-bottom: 6px; font-size: 19px; }
+  .zem-page .arp-step p { margin: 0; color: #444; }
+
+  /* Таблица цен */
+  .zem-page .arp-table-wrap { overflow-x: auto; }
+  .zem-page table.arp-prices { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); }
+  .zem-page table.arp-prices th, .zem-page table.arp-prices td { padding: 14px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  .zem-page table.arp-prices th { background: var(--brand-green); color: #fff; font-weight: 700; font-size: 15px; }
+  .zem-page table.arp-prices tr:last-child td { border-bottom: none; }
+  .zem-page table.arp-prices tr:nth-child(even) td { background: #fcfcfc; }
+  .zem-page .arp-price-val { white-space: nowrap; font-weight: 700; color: var(--brand-green); }
+  .zem-page .arp-price-note { font-size: 14px; color: var(--muted); margin-top: 14px; }
+
+  /* FAQ */
+  .zem-page .arp-faq-list { display: grid; gap: 12px; }
+  .zem-page .arp-faq-list details { border: 1px solid var(--line); background: #fff; }
+  .zem-page .arp-faq-list summary { padding: 16px 48px 16px 20px; cursor: pointer; font-weight: 700; color: var(--brand-green); list-style: none; position: relative; }
+  .zem-page .arp-faq-list summary::-webkit-details-marker { display: none; }
+  .zem-page .arp-faq-list summary::after { content: "+"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font-size: 24px; line-height: 1; color: var(--brand-red); font-weight: 400; }
+  .zem-page .arp-faq-list details[open] summary::after { content: "−"; }
+  .zem-page .arp-faq-answer { padding: 0 20px 18px; color: #444; }
+  .zem-page .arp-faq-answer p { margin: 0; }
+
+  /* Эксперт */
+  .zem-page .arp-expert {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 24px;
+    align-items: center;
+    padding: 28px;
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--brand-green);
+  }
+  .zem-page .arp-expert-photo { width: 132px; height: 132px; border-radius: 50%; object-fit: cover; background: #e3e7e4; border: 1px solid #d5ddd8; display: block; }
+  .zem-page .arp-expert-label { display: inline-block; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--brand-red); margin-bottom: 8px; }
+  .zem-page .arp-expert-name { margin: 0 0 6px; font-size: 22px; line-height: 1.3; color: var(--brand-green); font-weight: 700; }
+  .zem-page .arp-expert-role { margin: 0 0 10px; color: #444; font-size: 15px; }
+  .zem-page .arp-expert-text { margin: 0; color: var(--muted); font-size: 15px; }
+  .zem-page .arp-legal-note { font-size: 14px; color: var(--muted); margin-top: 20px; }
+
+  @media (max-width: 900px) {
+    .zem-page .arp-grid-2, .zem-page .arp-grid-3 { grid-template-columns: 1fr; }
+    .zem-page .arp-toc ol { columns: 1; }
+  }
+  @media (max-width: 640px) {
+    .zem-page .arp-section { padding: 36px 0; }
+    .zem-page .arp-lead { font-size: 16px; }
+    .zem-page .arp-step { grid-template-columns: 44px 1fr; padding: 18px; }
+    .zem-page .arp-step-num { width: 44px; height: 44px; font-size: 16px; }
+    .zem-page .arp-expert { grid-template-columns: 1fr; }
+    .zem-page .arp-expert-photo { width: 96px; height: 96px; }
+  }
+</style>
+
+<div class="zem-page">
+  <div class="arp-container">
+
+    <!-- Краткое содержание -->
+    <div class="arp-toc-wrap">
+      <nav class="arp-toc" aria-label="Краткое содержание">
+        <p class="arp-toc-title">Краткое содержание</p>
+        <ol>
+          <li><a href="#zem-what">Чем занимается земельный юрист (адвокат)</a></li>
+          <li><a href="#zem-when">Когда нужна помощь</a></li>
+          <li><a href="#zem-services">Направления работы</a></li>
+          <li><a href="#zem-disputes">Земельные споры</a></li>
+          <li><a href="#zem-pretrial">Досудебное урегулирование</a></li>
+          <li><a href="#zem-court">Представительство в суде</a></li>
+          <li><a href="#zem-why-us">Почему стоит обратиться в ЭЮК</a></li>
+          <li><a href="#zem-process">Как мы работаем</a></li>
+          <li><a href="#zem-prices">Стоимость услуг</a></li>
+          <li><a href="#zem-docs">Какие документы нужны</a></li>
+          <li><a href="#zem-faq">Частые вопросы</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- Чем занимается -->
+    <section class="arp-section" id="zem-what">
+      <h2>Чем занимается земельный юрист (адвокат)</h2>
+      <p class="arp-section-intro">Земельный юрист (адвокат) — это специалист по земельному и гражданскому праву, который сопровождает любые операции с землёй: от проверки участка перед покупкой до судебного спора с соседом или администрацией. Земля в России регулируется не только Земельным и Гражданским кодексами, но и федеральными законами, региональными и муниципальными актами — поэтому ситуация почти всегда требует индивидуального анализа, а не типового шаблона.</p>
+
+      <div class="arp-grid-3">
+        <div class="arp-card">
+          <h3>Сделки и оформление</h3>
+          <p>Проверка юридической чистоты участка, сопровождение купли-продажи, приватизация, регистрация прав в Росреестре, оформление прав, возникших ранее.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Границы и статус земли</h3>
+          <p>Межевание, установление и изменение границ, изменение вида разрешённого использования, исправление кадастровых и реестровых ошибок.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Споры и суд</h3>
+          <p>Досудебное урегулирование и представительство в суде: границы, право собственности, раздел участка, споры с властью, СНТ и ДНП.</p>
+        </div>
+      </div>
+
+      <div class="arp-accent-box">
+        <strong>Важно:</strong> обращаться к земельному юристу (адвокату) имеет смысл <em>до</em> подписания договора или <em>до</em> обращения в суд — на этом этапе исправление ошибок обходится дешевле и быстрее, чем после сделки или проигранного дела.
+      </div>
+    </section>
+
+    <!-- Когда нужна помощь -->
+    <section class="arp-section" id="zem-when">
+      <h2>Когда нужна помощь земельного юриста (адвоката)</h2>
+      <p class="arp-section-intro">Обратиться за юридической помощью стоит в любой ситуации, где на кону права на землю или значимая сумма. Вот типичные поводы.</p>
+
+      <div class="arp-grid-2">
+        <div class="arp-card">
+          <h3>До и во время сделки</h3>
+          <ul>
+            <li>Покупка или продажа земельного участка</li>
+            <li>Сомнения в юридической чистоте участка и документов</li>
+            <li>Покупка участка вместе со строениями</li>
+            <li>Оформление наследства на землю</li>
+            <li>Аренда, выкуп или приватизация участка</li>
+            <li>Изменение вида разрешённого использования</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>При конфликте или отказе</h3>
+          <ul>
+            <li>Сосед передвинул забор или занял часть участка</li>
+            <li>Ошибка межевания, наложение границ</li>
+            <li>Администрация отказывает в предоставлении или оформлении</li>
+            <li>Право собственности оспаривается</li>
+            <li>Нужно разделить участок между совладельцами или наследниками</li>
+            <li>Завышена кадастровая стоимость и налог</li>
+            <li>Пришла претензия, иск, предписание или штраф</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Направления работы -->
+    <section class="arp-section" id="zem-services">
+      <h2>Направления работы</h2>
+      <p class="arp-section-intro">Мы берем на себя как разовые задачи (проверить документы, подготовить иск), так и комплексное сопровождение — от проверки участка до регистрации права и исполнения решения суда.</p>
+
+      <div class="arp-grid-3">
+        <div class="arp-card">
+          <h3>Сделки с землёй</h3>
+          <ul>
+            <li>Проверка юридической чистоты участка</li>
+            <li>Сопровождение купли-продажи и аренды</li>
+            <li>Составление договоров и актов</li>
+            <li>Расчёты и гарантии при сделке</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Приватизация и права</h3>
+          <ul>
+            <li>Приватизация участка</li>
+            <li>Оформление прав, возникших ранее</li>
+            <li>Оформление прав при покупке зданий на участке</li>
+            <li>Регистрация прав в Росреестре</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Межевание и границы</h3>
+          <ul>
+            <li>Помощь в проведении межевания</li>
+            <li>Установление и уточнение границ</li>
+            <li>Исправление реестровых ошибок</li>
+            <li>Оспаривание результатов межевания</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Аренда и выкуп</h3>
+          <ul>
+            <li>Выкуп участка из аренды</li>
+            <li>Споры по арендной плате</li>
+            <li>Заключение и расторжение договоров аренды</li>
+            <li>Изменение вида разрешённого использования</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>СНТ, ДНП, кооперативы</h3>
+          <ul>
+            <li>Споры о землях общего назначения</li>
+            <li>Конфликты с правлением и решениями собраний</li>
+            <li>Образование новых участков</li>
+            <li>Взносы, обременения и ограничения</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Кадастр и оценка</h3>
+          <ul>
+            <li>Оспаривание кадастровой стоимости</li>
+            <li>Работа с кадастровыми инженерами</li>
+            <li>Сопровождение геодезической и судебной экспертизы</li>
+            <li>Снижение земельного налога и арендной платы</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Земельные споры -->
+    <section class="arp-section" id="zem-disputes">
+      <h2>Земельные споры</h2>
+      <p class="arp-section-intro">Земельный спор — конфликт между собственником участка и государством, собственником и третьими лицами по вопросам владения и пользования землёй. Мы ведём дела и за физических лиц, и за организации.</p>
+
+      <div class="arp-grid-3">
+        <div class="arp-card">
+          <h3>Споры о границах</h3>
+          <ul>
+            <li>Оспаривание межевания</li>
+            <li>Установление границ</li>
+            <li>Наложение и пересечение участков</li>
+            <li>Самовольный захват части участка</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Право собственности</h3>
+          <ul>
+            <li>Признание права собственности</li>
+            <li>Оспаривание зарегистрированного права</li>
+            <li>Споры о наследстве на землю</li>
+            <li>Установление факта владения</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Раздел и пользование</h3>
+          <ul>
+            <li>Раздел участка между совладельцами</li>
+            <li>Определение порядка пользования</li>
+            <li>Устранение препятствий в пользовании</li>
+            <li>Установление и прекращение сервитута</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Споры с властью</h3>
+          <ul>
+            <li>Отказ в предоставлении или выкупе участка</li>
+            <li>Изъятие земель для государственных нужд</li>
+            <li>Споры с лесным фондом и водоохранными зонами</li>
+            <li>Обжалование предписаний и штрафов</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Строения на земле</h3>
+          <ul>
+            <li>Снос незаконно возведённых строений</li>
+            <li>Признание права на строение</li>
+            <li>Взыскание ущерба с соседей</li>
+            <li>Споры о самовольной постройке</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Плата за землю</h3>
+          <ul>
+            <li>Оспаривание кадастровой стоимости</li>
+            <li>Споры по земельному налогу</li>
+            <li>Арендная плата и пересмотр условий</li>
+            <li>Взыскание задолженности по аренде</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Досудебное -->
+    <section class="arp-section" id="zem-pretrial">
+      <h2>Досудебное урегулирование</h2>
+      <p class="arp-section-intro">Не каждый конфликт нужно доводить до суда. Иногда достаточно юридически выверенной претензии, переговоров или правильного обращения в Росреестр либо администрацию — это быстрее и дешевле.</p>
+
+      <div class="arp-grid-2">
+        <div class="arp-card">
+          <h3>Что входит в работу</h3>
+          <ul class="arp-check-list">
+            <li>Правовой анализ правоустанавливающих и землеустроительных документов</li>
+            <li>Проверка сведений ЕГРН и оценка судебной перспективы</li>
+            <li>Стратегия: переговоры, претензия, обращение в орган власти</li>
+            <li>Подготовка пакета документов и правовой позиции</li>
+            <li>Сопровождение переговоров и фиксация договорённостей</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Когда досудебный порядок не поможет</h3>
+          <ul>
+            <li>Право на участок оспаривается другой стороной по существу</li>
+            <li>Требуется признание права собственности или изменение сведений ЕГРН</li>
+            <li>Нужно установить факт владения или определить порядок пользования</li>
+            <li>Орган власти отказал, но есть основания для обжалования в суде</li>
+          </ul>
+          <p style="margin-top:14px; color:#656565; font-size:15px;">В этих случаях специалист сразу выстраивает стратегию под судебное разбирательство, чтобы не терять время на формальные шаги.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Суд -->
+    <section class="arp-section" id="zem-court">
+      <h2>Представительство в суде</h2>
+      <p class="arp-section-intro">Земельные дела рассматривают суды общей юрисдикции и арбитражные суды — в зависимости от участников и характера спора. Мы готовим процессуальные документы и участвуем в заседаниях, а вы получаете понятный отчёт о ходе дела.</p>
+
+      <div class="arp-grid-3">
+        <div class="arp-card">
+          <h3>Суд первой инстанции</h3>
+          <p>Исковое заявление, доказательства, работа с экспертами (кадастровыми, оценочными, геодезическими), участие в заседаниях.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Апелляция и кассация</h3>
+          <p>Анализ решения, выявление оснований для отмены, подготовка и подача жалобы, представительство в вышестоящих инстанциях.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Исполнение решения</h3>
+          <p>Внесение изменений в ЕГРН, регистрация права, сопровождение исполнительного производства.</p>
+        </div>
+      </div>
+
+      <p class="arp-legal-note">Сроки. Рассмотрение земельного спора в суде первой инстанции обычно занимает от 3 до 6 месяцев, а с учётом экспертиз и апелляции дело может длиться до года и дольше. Задача специалиста — не затягивать процесс, а заранее выстроить доказательственную базу.</p>
+    </section>
+
+    <!-- Почему мы -->
+    <section class="arp-section" id="zem-why-us">
+      <h2>Почему стоит обратиться в Экспертную Юридическую Коллегию</h2>
+      <p class="arp-section-intro">Земельные вопросы — это работа с документами, экспертизами и государственными органами. Чем раньше подключается специалист, тем больше вариантов защиты и тем меньше стоимость исправления ошибок.</p>
+
+      <div class="arp-grid-2">
+        <div class="arp-card">
+          <ul class="arp-check-list">
+            <li><strong>Профильная специализация.</strong> Ведём земельные вопросы в Санкт-Петербурге и Ленинградской области, знаем практику районных судов.</li>
+            <li><strong>Честная оценка перспектив.</strong> Скажем, есть ли правовые основания для спора и стоит ли идти в суд.</li>
+            <li><strong>Работа с экспертами.</strong> Привлекаем кадастровых инженеров, геодезистов и оценщиков, формулируем вопросы для экспертизы.</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <ul class="arp-check-list">
+            <li><strong>Конфиденциальность.</strong> Информация по делу защищена адвокатской тайной.</li>
+            <li><strong>Фиксированные условия.</strong> Объём работ и стоимость закрепляем в договоре, без скрытых платежей.</li>
+            <li><strong>Полный цикл.</strong> От проверки документов до регистрации права в Росреестре и исполнения решения суда.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как работаем -->
+    <section class="arp-section" id="zem-process">
+      <h2>Как мы работаем</h2>
+      <p class="arp-section-intro">Прозрачный порядок: вы понимаете, какие шаги предстоят, сколько они стоят и какой результат ожидается на каждом этапе.</p>
+
+      <div class="arp-steps">
+        <div class="arp-step">
+          <div class="arp-step-num">01</div>
+          <div>
+            <h3>Консультация и первичная оценка</h3>
+            <p>Разбираем ситуацию, смотрим документы, определяем задачу и вероятные перспективы.</p>
+          </div>
+        </div>
+        <div class="arp-step">
+          <div class="arp-step-num">02</div>
+          <div>
+            <h3>Правовой анализ и стратегия</h3>
+            <p>Проверяем сведения ЕГРН, правоустанавливающие и землеустроительные документы, выбираем способ решения и оцениваем риски.</p>
+          </div>
+        </div>
+        <div class="arp-step">
+          <div class="arp-step-num">03</div>
+          <div>
+            <h3>Досудебная работа</h3>
+            <p>Готовим претензию или обращение, ведём переговоры, при необходимости направляем адвокатские запросы и собираем доказательства.</p>
+          </div>
+        </div>
+        <div class="arp-step">
+          <div class="arp-step-num">04</div>
+          <div>
+            <h3>Суд и экспертизы</h3>
+            <p>Подаём иск или возражения, участвуем в заседаниях, работаем с экспертами и представляем вашу позицию.</p>
+          </div>
+        </div>
+        <div class="arp-step">
+          <div class="arp-step-num">05</div>
+          <div>
+            <h3>Оформление результата</h3>
+            <p>Добиваемся внесения изменений в ЕГРН, регистрации права и фактического исполнения решения.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Цены -->
+    <section class="arp-section" id="zem-prices">
+      <h2>Стоимость услуг земельного юриста (адвоката)</h2>
+      <p class="arp-section-intro">Стоимость зависит от задачи, стадии, количества объектов и необходимости экспертиз. Ниже — ориентировочные цены, средние по рынку Санкт-Петербурга. Точная сумма определяется после анализа документов.</p>
+
+      <div class="arp-table-wrap">
+        <table class="arp-prices" aria-label="Стоимость услуг земельного юриста (адвоката)">
+          <thead>
+            <tr>
+              <th>Услуга</th>
+              <th>Что входит</th>
+              <th>Стоимость</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Консультация</strong></td>
+              <td>Разбор ситуации, оценка перспектив, рекомендации по документам и дальнейшим действиям</td>
+              <td class="arp-price-val">от 3 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Правовой анализ документов</strong></td>
+              <td>Изучение правоустанавливающих и землеустроительных документов, выписок ЕГРН, письменное заключение</td>
+              <td class="arp-price-val">от 7 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Сопровождение сделки с участком</strong></td>
+              <td>Проверка юридической чистоты, подготовка договора, сопровождение расчётов и регистрации</td>
+              <td class="arp-price-val">от 15 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Приватизация и оформление прав</strong></td>
+              <td>Подготовка документов, обращения в органы власти и Росреестр, регистрация права</td>
+              <td class="arp-price-val">от 20 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Межевание и установление границ</strong></td>
+              <td>Работа с кадастровым инженером, подготовка документов, исправление реестровых ошибок</td>
+              <td class="arp-price-val">от 15 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Оспаривание кадастровой стоимости</strong></td>
+              <td>Подготовка заявления и обоснования, работа с оценщиком, сопровождение в комиссии и суде</td>
+              <td class="arp-price-val">от 20 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Досудебное урегулирование</strong></td>
+              <td>Претензия, переговоры, обращения в органы власти и Росреестр</td>
+              <td class="arp-price-val">от 10 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Исковое заявление / жалоба</strong></td>
+              <td>Подготовка иска, возражений на иск, апелляционной или кассационной жалобы</td>
+              <td class="arp-price-val">от 15 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Суд первой инстанции</strong></td>
+              <td>Ведение дела под ключ: документы, доказательства, экспертизы, участие в заседаниях</td>
+              <td class="arp-price-val">от 35 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Апелляция и кассация</strong></td>
+              <td>Обжалование решения, подготовка жалобы и представительство в вышестоящей инстанции</td>
+              <td class="arp-price-val">от 25 000 ₽</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="arp-price-note">Указанные цены являются ориентировочными и не являются публичной офертой. Итоговая стоимость определяется после анализа документов и объёма работы. Государственная пошлина и стоимость экспертиз оплачиваются отдельно.</p>
+    </section>
+
+    <!-- Документы -->
+    <section class="arp-section" id="zem-docs">
+      <h2>Какие документы нужны</h2>
+      <p class="arp-section-intro">Чем полнее комплект документов, тем точнее оценка перспектив и стоимость. Если чего-то не хватает — поможем получить выписки и сведения.</p>
+
+      <div class="arp-grid-2">
+        <div class="arp-card">
+          <h3>Базовый комплект</h3>
+          <ul class="arp-check-list">
+            <li>Правоустанавливающие документы на участок (договор, свидетельство, решение, акт)</li>
+            <li>Выписка из ЕГРН</li>
+            <li>Межевой план, кадастровый план или схема участка</li>
+            <li>Технический или градостроительный план, если есть строения</li>
+            <li>Договоры аренды, купли-продажи и приложения к ним</li>
+            <li>Переписка: претензии, письма, ответы органов власти, предписания</li>
+            <li>Документы по судебному делу, если процесс уже начался</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Что уточнить на консультации</h3>
+          <ul>
+            <li>Кто является собственником участка по данным ЕГРН</li>
+            <li>Какие обременения, ограничения и зоны действуют</li>
+            <li>Проводилось ли межевание и когда</li>
+            <li>Есть ли спор или претензии со стороны третьих лиц</li>
+            <li>Не пропущен ли срок исковой давности</li>
+            <li>Есть ли решение суда, которое нужно обжаловать</li>
+          </ul>
+          <p style="margin-top:14px; color:#656565; font-size:15px;">Если не уверены, какие документы нужны именно вам, — начните с консультации: специалист скажет, что запросить в первую очередь.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="arp-section" id="zem-faq">
+      <h2>Частые вопросы</h2>
+      <p class="arp-section-intro">Ответы на вопросы, которые чаще всего задают клиенты перед началом работы с земельным юристом (адвокатом) в Санкт-Петербурге.</p>
+
+      <div class="arp-faq-list">
+        <details>
+          <summary>Чем занимается земельный юрист (адвокат)?</summary>
+          <div class="arp-faq-answer">
+            <p>Сопровождает сделки с землёй, приватизацию и оформление прав, межевание и установление границ, аренду и выкуп участков, оспаривание кадастровой стоимости, а также ведёт земельные споры в досудебном порядке и в суде.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Сколько стоит земельный юрист (адвокат)?</summary>
+          <div class="arp-faq-answer">
+            <p>Консультация — от 3 000 ₽, правовой анализ документов — от 7 000 ₽, сопровождение сделки или межевания — от 15 000 ₽, досудебное урегулирование — от 10 000 ₽, ведение дела в суде первой инстанции — от 35 000 ₽. Итоговая стоимость зависит от задачи, стадии, количества объектов и необходимости экспертиз.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Нужен ли юрист при покупке земельного участка?</summary>
+          <div class="arp-faq-answer">
+            <p>Желательно. Проверка юридической чистоты помогает выявить обременения, ошибки в документах, споры о границах и риски оспаривания сделки. Стоимость проверки, как правило, ниже стоимости исправления последствий неудачной покупки.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Обязательно ли доводить земельный спор до суда?</summary>
+          <div class="arp-faq-answer">
+            <p>Нет. Часть споров решается досудебно: претензией, переговорами, исправлением реестровой ошибки или обращением в администрацию. Если урегулировать конфликт мирно невозможно, специалист подготовит иск и представит интересы в суде.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Можно ли оспорить кадастровую стоимость участка?</summary>
+          <div class="arp-faq-answer">
+            <p>Да. Если кадастровая стоимость завышена, её можно оспорить в комиссии при Росреестре или в суде, подтвердив рыночную стоимость отчётом оценщика. Это снижает земельный налог и арендную плату за участок.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Вы работаете только в Санкт-Петербурге?</summary>
+          <div class="arp-faq-answer">
+            <p>Экспертная Юридическая Коллегия находится в Санкт-Петербурге и ведёт земельные вопросы в судах Санкт-Петербурга и Ленинградской области. По делам в других регионах формат сотрудничества обсуждается индивидуально.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Экспертный блок -->
+    <section class="arp-section" id="zem-expert">
+      <div class="arp-expert">
+        <img
+          class="arp-expert-photo"
+          src="https://elc-spb.ru/upload/iblock/e7f/byez26db3x14ooxfty8pi8b4yxp9rno4.png"
+          alt="Денис Калмышов — адвокат Экспертной Юридической Коллегии"
+          width="132"
+          height="132"
+          loading="lazy"
+        >
+        <div>
+          <div class="arp-expert-label">Текст проверил</div>
+          <p class="arp-expert-name">Денис Калмышов</p>
+          <p class="arp-expert-role">
+            Адвокат, соучредитель и заместитель председателя Коллегии адвокатов «Советник»
+          </p>
+          <p class="arp-expert-text">Материал проверен на соответствие действующему земельному и гражданскому законодательству, а также практике рассмотрения земельных споров. Информация на странице носит справочный характер и не является индивидуальной юридической консультацией.</p>
+        </div>
+      </div>
+
+      <p class="arp-legal-note">Информация на странице актуальна на дату публикации и может быть обновлена при изменении законодательства или практики.</p>
+    </section>
+
+  </div>
+</div>
+
+<!-- Микроразметка FAQ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Чем занимается земельный юрист (адвокат)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Сопровождает сделки с землёй, приватизацию и оформление прав, межевание и установление границ, аренду и выкуп участков, оспаривание кадастровой стоимости, а также ведёт земельные споры в досудебном порядке и в суде."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько стоит земельный юрист (адвокат)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Консультация — от 3 000 ₽, правовой анализ документов — от 7 000 ₽, сопровождение сделки или межевания — от 15 000 ₽, досудебное урегулирование — от 10 000 ₽, ведение дела в суде первой инстанции — от 35 000 ₽. Итоговая стоимость зависит от задачи, стадии, количества объектов и необходимости экспертиз."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужен ли юрист при покупке земельного участка?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Желательно. Проверка юридической чистоты помогает выявить обременения, ошибки в документах, споры о границах и риски оспаривания сделки."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Обязательно ли доводить земельный спор до суда?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. Часть споров решается досудебно: претензией, переговорами, исправлением реестровой ошибки или обращением в администрацию. Если урегулировать конфликт мирно невозможно, специалист подготовит иск и представит интересы в суде."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли оспорить кадастровую стоимость земельного участка?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Если кадастровая стоимость завышена, её можно оспорить в комиссии при Росреестре или в суде, подтвердив рыночную стоимость отчётом оценщика."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Микроразметка услуги -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Земельный юрист (адвокат) в Санкт-Петербурге",
+  "serviceType": "Юридические услуги по земельным вопросам",
+  "url": "https://elc-spb.ru/advokat/zemelnye-spory/",
+  "provider": {
+    "@type": "LegalService",
+    "name": "Экспертная Юридическая Коллегия",
+    "url": "https://elc-spb.ru/",
+    "telephone": "+7 (911) 924-03-26",
+    "email": "elcexpert@yandex.ru",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Санкт-Петербург",
+      "streetAddress": "Левашовский пр-т, 12",
+      "addressCountry": "RU"
+    },
+    "openingHours": ["Mo-Fr 09:00-18:00"]
+  },
+  "areaServed": ["Санкт-Петербург", "Ленинградская область"],
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Консультация земельного юриста (адвоката)",
+      "description": "Цена от 3 000 руб.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "3000",
+        "priceCurrency": "RUB"
+      },
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Правовой анализ документов",
+      "description": "Цена от 7 000 руб.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "7000",
+        "priceCurrency": "RUB"
+      },
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Сопровождение сделки с земельным участком",
+      "description": "Цена от 15 000 руб.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "15000",
+        "priceCurrency": "RUB"
+      },
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Приватизация и оформление прав на землю",
+      "description": "Цена от 20 000 руб.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "20000",
+        "priceCurrency": "RUB"
+      },
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Ведение дела в суде первой инстанции",
+      "description": "Цена от 35 000 руб.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "35000",
+        "priceCurrency": "RUB"
+      },
+      "availability": "https://schema.org/InStock"
+    }
+  ]
+}
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66b4d07be139ce0',t:'MTc5NjcyNzk4OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66b4d07be139ce0',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
