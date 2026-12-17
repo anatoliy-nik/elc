@@ -1,0 +1,727 @@
+<!--
+  SEO-РЕКОМЕНДАЦИИ (для внедрения в CMS Bitrix)
+  ============================================================
+  Title: Юридический адрес в Санкт-Петербурге и Ленинградской области — помещения партнёров | ЭЮК
+  Description: Предоставляем юридический адрес только в реальных помещениях партнёров: Санкт-Петербург, Ленинградская область, г. Приозерск. Договор аренды, гарантийное письмо, документы для ФНС. Без массовых адресов.
+  H1: Юридический адрес в Санкт-Петербурге и Ленинградской области
+  URL: /juruslugi-jurlicam/yuridicheskiy-adres/
+  Canonical: https://elc-spb.ru/juruslugi-jurlicam/yuridicheskiy-adres/
+
+  КЛАСТЕР ЭТОЙ СТРАНИЦЫ:
+    юридический адрес / аренда юридического адреса / предоставление юридического
+    адреса / юридический адрес для регистрации ООО / смена юридического адреса
+    + гео: Санкт-Петербург, Ленинградская область, Приозерск
+
+  УТП (обязательно сохранять при правках):
+    — адреса ТОЛЬКО в реальных помещениях партнёров (не «бумажные» адреса);
+    — Санкт-Петербург (весь), Ленинградская область (вся), г. Приозерск (весь);
+    — в Приозерске — офисы: два кабинета под сдачу.
+
+  Перед публикацией проверить:
+  1) Цены (в таблице — ориентиры по рынку СПб, нужно подтвердить).
+  2) Телефон/email, данные эксперта.
+  3) Номер договора аренды/условия продления.
+  4) BreadcrumbList — на уровне шаблона CMS.
+-->
+
+<style>
+  .uradr-page {
+    --brand-green: #1D3525;
+    --brand-green-dark: #101e15;
+    --brand-red: #921A1C;
+    --brand-red-dark: #7b0e0f;
+    --text: #23241F;
+    --muted: #656565;
+    --line: #EAEAEA;
+    --bg-soft: #f8f9fa;
+    --max: 1140px;
+    font-family: "Nunito", "Open Sans", Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  .uradr-page *, .uradr-page *::before, .uradr-page *::after { box-sizing: border-box; }
+  .uradr-page img { max-width: 100%; height: auto; }
+  .uradr-page a { color: var(--brand-red); text-decoration: underline; text-decoration-color: rgba(146,26,28,.35); text-underline-offset: 3px; }
+  .uradr-page a:hover { color: var(--brand-red-dark); }
+  .uradr-page p { margin: 0 0 14px; }
+  .uradr-page p:last-child { margin-bottom: 0; }
+
+  .uradr-page .arp-container { width: 100%; max-width: 100%; margin: 0; }
+
+  /* --- Резиновость: не выходим за пределы контейнера темы --- */
+  .uradr-page, .uradr-page * { min-width: 0; }
+  .uradr-page { width: 100%; max-width: none; overflow-wrap: break-word; }
+  /* компенсируем gutter Bootstrap-колонки темы */
+  .uf-content2 > .col-12 > .uradr-page,
+  .uf-content2 > .uradr-page { margin-left: calc(var(--bs-gutter-x, 1.5rem) * -0.5); margin-right: calc(var(--bs-gutter-x, 1.5rem) * -0.5); width: auto; }
+  .uradr-page .arp-container > * { max-width: 100%; }
+  .uradr-page table.arp-prices { table-layout: auto; }
+  .uradr-page .arp-table-wrap { max-width: 100%; -webkit-overflow-scrolling: touch; }
+
+  /* Сброс списков от темы сайта (стрелки/маркеры шаблона) */
+  .uradr-page ul, .uradr-page ol { list-style-position: outside; }
+  .uradr-page li { background-image: none; }
+  .uradr-page li::before, .uradr-page li::after { content: none !important; }
+  .uradr-page ul.arp-check-list li::before { content: "" !important; }
+
+  /* Шапка страницы */
+  .uradr-page .arp-head { padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+  .uradr-page .arp-breadcrumbs { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+  .uradr-page .arp-breadcrumbs a { color: var(--muted); text-decoration: none; }
+  .uradr-page .arp-breadcrumbs a:hover { color: var(--brand-red); text-decoration: underline; }
+  .uradr-page .arp-breadcrumbs span { margin: 0 8px; color: #999; }
+
+  .uradr-page h1 {
+    margin: 0 0 16px;
+    font-size: clamp(30px, 4.4vw, 44px);
+    line-height: 1.2;
+    font-weight: 700;
+    color: var(--brand-green);
+  }
+  .uradr-page .arp-lead {
+    margin: 0 0 28px;
+    max-width: 920px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #3f3f3f;
+  }
+  .uradr-page .arp-head-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+    align-items: center;
+  }
+  .uradr-page .arp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 24px;
+    border-radius: 60px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all .25s ease;
+    border: 1px solid transparent;
+    cursor: pointer;
+    line-height: 1.2;
+  }
+  .uradr-page .arp-btn-primary { background: var(--brand-red); color: #fff; border-color: var(--brand-red); }
+  .uradr-page .arp-btn-primary:hover { background: var(--brand-red-dark); border-color: var(--brand-red-dark); color: #fff; }
+  .uradr-page .arp-btn-outline { background: transparent; color: var(--brand-green); border-color: var(--brand-green); }
+  .uradr-page .arp-btn-outline:hover { background: var(--brand-green); color: #fff; }
+  .uradr-page .arp-head-phone { font-size: 15px; color: var(--muted); }
+  .uradr-page .arp-head-phone a { font-weight: 700; color: var(--brand-green); text-decoration: none; white-space: nowrap; }
+  .uradr-page .arp-head-phone a:hover { color: var(--brand-red); }
+
+  /* Краткое содержание */
+  .uradr-page .arp-toc-wrap { padding: 28px 0 0; }
+  .uradr-page .arp-toc {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--brand-green);
+    padding: 22px 24px;
+  }
+  .uradr-page .arp-toc-title { margin: 0 0 14px; font-size: 18px; font-weight: 700; color: var(--brand-green); }
+  .uradr-page .arp-toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 32px; list-style: decimal !important; }
+  .uradr-page .arp-toc li { margin-bottom: 8px; break-inside: avoid; list-style: decimal !important; }
+  .uradr-page .arp-toc a { color: #333; text-decoration: none; }
+  .uradr-page .arp-toc a:hover { color: var(--brand-red); text-decoration: underline; }
+
+  /* Секции */
+  .uradr-page .arp-section { padding: 48px 0; }
+  .uradr-page .arp-section + .arp-section { border-top: 1px solid var(--line); }
+  .uradr-page .arp-section-soft { background: var(--bg-soft); }
+  .uradr-page h2 {
+    margin: 0 0 20px;
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.25;
+    color: var(--brand-green);
+    font-weight: 700;
+  }
+  .uradr-page h3 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    line-height: 1.35;
+    color: var(--brand-green);
+    font-weight: 700;
+  }
+  .uradr-page .arp-section-intro { max-width: 920px; margin-bottom: 24px; color: #3f3f3f; font-size: 17px; }
+
+  .uradr-page .arp-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  .uradr-page .arp-grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+
+  .uradr-page .arp-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    padding: 24px;
+    height: 100%;
+  }
+  .uradr-page .arp-card ul { margin: 0; padding-left: 20px; list-style: disc !important; }
+  .uradr-page .arp-card ul.arp-check-list { padding-left: 0 !important; list-style: none !important; }
+  .uradr-page .arp-card li { margin-bottom: 8px; list-style: disc !important; }
+  .uradr-page .arp-card ul.arp-check-list li { list-style: none !important; }
+  .uradr-page .arp-card li:last-child { margin-bottom: 0; }
+
+  .uradr-page .arp-accent-box {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--brand-red);
+    padding: 20px 24px;
+    margin-top: 24px;
+    color: #3f3f3f;
+  }
+  .uradr-page .arp-accent-box strong { color: var(--brand-green); }
+
+  .uradr-page .arp-check-list { list-style: none !important; list-style-type: none !important; padding: 0 !important; margin: 0; }
+  .uradr-page .arp-check-list li { list-style: none !important; list-style-type: none !important; position: relative; padding: 0 0 0 30px !important; margin: 0 0 10px 0 !important; background: none !important; }
+  .uradr-page .arp-check-list li::marker { content: ""; display: none; }
+  .uradr-page .arp-check-list li::before {
+    content: "" !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 0.35em !important;
+    width: 16px !important;
+    height: 16px !important;
+    margin: 0 !important;
+    background: none !important;
+    border: none !important;
+    transform: none !important;
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M2.5 8.5l3.4 3.4L13.5 4.3' fill='none' stroke='%23921A1C' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: 16px 16px !important;
+  }
+  .uradr-page .arp-check-list li::after { content: none !important; display: none !important; }
+
+  /* Шаги */
+  .uradr-page .arp-steps { display: grid; gap: 16px; }
+  .uradr-page .arp-step { display: grid; grid-template-columns: 56px 1fr; gap: 16px; padding: 20px 24px; background: #fff; border: 1px solid var(--line); align-items: start; }
+  .uradr-page .arp-step-num { width: 56px; height: 56px; border-radius: 50%; background: var(--brand-green); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; line-height: 1; }
+  .uradr-page .arp-step h3 { margin-bottom: 6px; font-size: 19px; }
+  .uradr-page .arp-step p { margin: 0; color: #444; }
+
+  /* Таблица цен */
+  .uradr-page .arp-table-wrap { overflow-x: auto; }
+  .uradr-page table.arp-prices { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); }
+  .uradr-page table.arp-prices th, .uradr-page table.arp-prices td { padding: 14px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  .uradr-page table.arp-prices th { background: var(--brand-green); color: #fff; font-weight: 700; font-size: 15px; }
+  .uradr-page table.arp-prices tr:last-child td { border-bottom: none; }
+  .uradr-page table.arp-prices tr:nth-child(even) td { background: #fcfcfc; }
+  .uradr-page .arp-price-val { font-weight: 700; color: var(--brand-green); }
+  .uradr-page .arp-price-note { font-size: 14px; color: var(--muted); margin-top: 14px; }
+
+  /* FAQ */
+  .uradr-page .arp-faq-list { display: grid; gap: 12px; }
+  .uradr-page .arp-faq-list details { border: 1px solid var(--line); background: #fff; }
+  .uradr-page .arp-faq-list summary { padding: 16px 48px 16px 20px; cursor: pointer; font-weight: 700; color: var(--brand-green); list-style: none; position: relative; }
+  .uradr-page .arp-faq-list summary::-webkit-details-marker { display: none; }
+  .uradr-page .arp-faq-list summary::after { content: "+"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font-size: 24px; line-height: 1; color: var(--brand-red); font-weight: 400; }
+  .uradr-page .arp-faq-list details[open] summary::after { content: "−"; }
+  .uradr-page .arp-faq-answer { padding: 0 20px 18px; color: #444; }
+  .uradr-page .arp-faq-answer p { margin: 0; }
+
+  /* Эксперт */
+  .uradr-page .arp-expert {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 24px;
+    align-items: center;
+    padding: 28px;
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--brand-green);
+  }
+  .uradr-page .arp-expert-photo { width: 132px; height: 132px; border-radius: 50%; object-fit: cover; background: #e3e7e4; border: 1px solid #d5ddd8; display: block; }
+  .uradr-page .arp-expert-label { display: inline-block; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--brand-red); margin-bottom: 8px; }
+  .uradr-page .arp-expert-name { margin: 0 0 6px; font-size: 22px; line-height: 1.3; color: var(--brand-green); font-weight: 700; }
+  .uradr-page .arp-expert-role { margin: 0 0 10px; color: #444; font-size: 15px; }
+  .uradr-page .arp-expert-text { margin: 0; color: var(--muted); font-size: 15px; }
+  .uradr-page .arp-legal-note { font-size: 14px; color: var(--muted); margin-top: 20px; }
+
+  @media (max-width: 900px) {
+    .uradr-page .arp-grid-2, .uradr-page .arp-grid-3 { grid-template-columns: 1fr; }
+    .uradr-page .arp-toc ol { columns: 1; }
+  }
+  @media (max-width: 640px) {
+    .uradr-page .arp-section { padding: 36px 0; }
+    .uradr-page .arp-lead { font-size: 16px; }
+    .uradr-page .arp-step { grid-template-columns: 44px 1fr; padding: 18px; }
+    .uradr-page .arp-step-num { width: 44px; height: 44px; font-size: 16px; }
+    .uradr-page .arp-expert { grid-template-columns: 1fr; }
+    .uradr-page .arp-expert-photo { width: 96px; height: 96px; }
+  }
+</style>
+
+<div class="uradr-page">
+  <div class="arp-container">
+
+    <!-- Лид -->
+    <p class="arp-lead">Юридический адрес только в реальных помещениях партнёров — в Санкт-Петербурге, Ленинградской области и г. Приозерске. Никаких «бумажных» адресов и массовых регистраций: вы получаете договор аренды, гарантийное письмо и пакет документов для ФНС.</p>
+
+    <!-- Краткое содержание -->
+    <div class="arp-toc-wrap">
+      <nav class="arp-toc" aria-label="Краткое содержание">
+        <p class="arp-toc-title">Краткое содержание</p>
+        <ol>
+          <li><a href="#ur-what">Что такое юридический адрес</a></li>
+          <li><a href="#ur-when">Кому и когда он нужен</a></li>
+          <li><a href="#ur-offer">Что входит в услугу</a></li>
+          <li><a href="#ur-geo">Где действуют адреса</a></li>
+          <li><a href="#ur-why-us">Почему стоит обратиться в ЭЮК</a></li>
+          <li><a href="#ur-process">Как мы работаем</a></li>
+          <li><a href="#ur-prices">Стоимость</a></li>
+          <li><a href="#ur-docs">Какие документы нужны</a></li>
+          <li><a href="#ur-faq">Частые вопросы</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- Что такое -->
+    <section class="arp-section" id="ur-what">
+      <h2>Что такое юридический адрес</h2>
+      <p class="arp-section-intro">Юридический адрес — это адрес места нахождения организации, который вносится в ЕГРЮЛ. По нему налоговая, суды и контрагенты направляют официальную корреспонденцию, а инспекция может провести проверку. Без адреса нельзя зарегистрировать ООО.</p>
+
+      <div class="arp-grid-3">
+        <div class="arp-card">
+          <h3>Для регистрации</h3>
+          <p>Адрес обязателен при первичной регистрации ООО: без него налоговая не внесёт запись в ЕГРЮЛ.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Для действующего бизнеса</h3>
+          <p>Нужен при смене места нахождения, переезде из другого региона, смене налоговой инспекции.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Для связи с компанией</h3>
+          <p>По адресу должна обеспечиваться связь: приём корреспонденции, подтверждение при выездной проверке.</p>
+        </div>
+      </div>
+
+      <div class="arp-accent-box">
+        <strong>Важно:</strong> с 2024 года ФНС усилила контроль за юридическими адресами. Адрес массовой регистрации, «почтовый ящик» без реального помещения или адрес без согласия собственника — почти гарантированный отказ и запись о недостоверности сведений в ЕГРЮЛ. Поэтому мы работаем только с помещениями партнёров.
+      </div>
+    </section>
+
+    <!-- Кому нужен -->
+    <section class="arp-section" id="ur-when">
+      <h2>Кому и когда нужен юридический адрес</h2>
+      <p class="arp-section-intro">Адрес нужен компаниям, у которых нет собственного помещения, а также тем, кто меняет регион или налоговую.</p>
+
+      <div class="arp-grid-2">
+        <div class="arp-card">
+          <h3>Типичные ситуации</h3>
+          <ul>
+            <li>Первичная регистрация ООО</li>
+            <li>Смена юридического адреса</li>
+            <li>Переезд компании из другого региона</li>
+            <li>Смена налоговой инспекции</li>
+            <li>Онлайн-бизнес без офиса</li>
+            <li>Требуется заменить адрес, по которому в ЕГРЮЛ внесена запись о недостоверности</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Кому адрес не нужен</h3>
+          <ul>
+            <li>Компании с собственным помещением</li>
+            <li>Тем, кто арендует офис и может указать его в ЕГРЮЛ</li>
+            <li>ИП — они регистрируются по месту жительства</li>
+          </ul>
+          <p style="margin-top:14px; color:#656565; font-size:15px;">Если сомневаетесь, подходит ли ваш случай, — позвоните, разберёмся за пару минут.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Что входит -->
+    <section class="arp-section" id="ur-offer">
+      <h2>Что входит в услугу</h2>
+      <p class="arp-section-intro">Клиент получает не просто адрес, а полный пакет документов и сопровождение до результата.</p>
+
+      <div class="arp-grid-3">
+        <div class="arp-card">
+          <h3>Подбор адреса</h3>
+          <p>Подбираем помещение партнёра под требования ФНС, вид деятельности и нужную инспекцию.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Документы для ФНС</h3>
+          <p>Договор аренды, гарантийное письмо собственника, копии правоустанавливающих документов, акт приёма-передачи.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Сопровождение регистрации</h3>
+          <p>Помощь с заявлением по форме Р11001, подача документов, подготовка к вопросам инспекции.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Смена адреса</h3>
+          <p>Подготовка заявления и документов для перевода компании на новый адрес, взаимодействие с налоговой.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Приём корреспонденции</h3>
+          <p>Помещение реально существует и работает — корреспонденция принимается и передаётся вам.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Продление</h3>
+          <p>Помогаем продлить договор аренды на новый срок без повторного сбора документов.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Гео -->
+    <section class="arp-section" id="ur-geo">
+      <h2>Где действуют адреса</h2>
+      <p class="arp-section-intro">Мы предоставляем юридические адреса в помещениях партнёров на трёх территориях.</p>
+
+      <div class="arp-grid-3">
+        <div class="arp-card">
+          <h3>Санкт-Петербург</h3>
+          <p>Весь город. Подбираем адрес под вашу налоговую инспекцию и район.</p>
+        </div>
+        <div class="arp-card">
+          <h3>Ленинградская область</h3>
+          <p>Вся область. Адреса в помещениях партнёров — с документами и подтверждением связи.</p>
+        </div>
+        <div class="arp-card">
+          <h3>г. Приозерск</h3>
+          <p>Весь город. В Приозерске у нас офисы — два кабинета под сдачу: можно арендовать не только адрес, но и рабочее помещение.</p>
+        </div>
+      </div>
+
+      <div class="arp-accent-box">
+        <strong>Приозерск — отдельное предложение:</strong> два кабинета в офисе под сдачу. Подходит, если нужен не только юридический адрес, но и фактическое рабочее место в Ленинградской области.
+      </div>
+    </section>
+
+    <!-- Почему мы -->
+    <section class="arp-section" id="ur-why-us">
+      <h2>Почему стоит обратиться в Экспертную Юридическую Коллегию</h2>
+
+      <div class="arp-grid-2">
+        <div class="arp-card">
+          <ul class="arp-check-list">
+            <li><strong>Только реальные помещения.</strong> Не «бумажные» адреса: помещения партнёров существуют, по ним возможна проверка ФНС.</li>
+            <li><strong>Не массовая регистрация.</strong> Проверяем адрес перед предоставлением — риск отказа минимальный.</li>
+            <li><strong>Полный пакет документов.</strong> Договор аренды, гарантийное письмо, акт, копии документов собственника.</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <ul class="arp-check-list">
+            <li><strong>Юридическое сопровождение.</strong> Помогаем с заявлением Р11001, сменой адреса и запросами инспекции.</li>
+            <li><strong>Работаем по всей Ленинградской области.</strong> СПб, область и Приозерск — без привязки к одному району.</li>
+            <li><strong>Конфиденциальность.</strong> Информация по сделке защищена адвокатской тайной.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как работаем -->
+    <section class="arp-section" id="ur-process">
+      <h2>Как мы работаем</h2>
+
+      <div class="arp-steps">
+        <div class="arp-step">
+          <div class="arp-step-num">01</div>
+          <div>
+            <h3>Заявка и консультация</h3>
+            <p>Уточняем задачу: регистрация, смена адреса, переезд, нужная налоговая инспекция.</p>
+          </div>
+        </div>
+        <div class="arp-step">
+          <div class="arp-step-num">02</div>
+          <div>
+            <h3>Подбор адреса</h3>
+            <p>Предлагаем варианты в помещениях партнёров и согласуем условия с собственником.</p>
+          </div>
+        </div>
+        <div class="arp-step">
+          <div class="arp-step-num">03</div>
+          <div>
+            <h3>Договор и документы</h3>
+            <p>Оформляем договор аренды, гарантийное письмо и пакет для налоговой.</p>
+          </div>
+        </div>
+        <div class="arp-step">
+          <div class="arp-step-num">04</div>
+          <div>
+            <h3>Регистрация и использование</h3>
+            <p>Сопровождаем подачу документов, внесение записи в ЕГРЮЛ, приём корреспонденции.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Цены -->
+    <section class="arp-section" id="ur-prices">
+      <h2>Стоимость юридического адреса</h2>
+      <p class="arp-section-intro">Стоимость зависит от региона, наличия почтового обслуживания и того, нужна ли регистрация под ключ. Точную цену назовём после подбора адреса.</p>
+
+      <div class="arp-table-wrap">
+        <table class="arp-prices" aria-label="Стоимость юридического адреса">
+          <thead>
+            <tr>
+              <th>Услуга</th>
+              <th>Что входит</th>
+              <th>Стоимость</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Консультация и подбор адреса</strong></td>
+              <td>Разбор задачи, проверка инспекции, подбор вариантов</td>
+              <td class="arp-price-val">бесплатно</td>
+            </tr>
+            <tr>
+              <td><strong>Юридический адрес в СПб (11 мес.)</strong></td>
+              <td>Договор аренды, гарантийное письмо, пакет документов для ФНС</td>
+              <td class="arp-price-val">от 15 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Юридический адрес в ЛО (11 мес.)</strong></td>
+              <td>То же, помещения партнёров в Ленинградской области</td>
+              <td class="arp-price-val">от 12 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Юридический адрес в Приозерске</strong></td>
+              <td>Офис, два кабинета под сдачу, адрес + помещение</td>
+              <td class="arp-price-val">от 12 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Смена юридического адреса</strong></td>
+              <td>Подготовка заявления, документы, взаимодействие с ИФНС</td>
+              <td class="arp-price-val">от 15 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Регистрация ООО под ключ</strong></td>
+              <td>Адрес + подготовка и подача документов на регистрацию</td>
+              <td class="arp-price-val">от 20 000 ₽</td>
+            </tr>
+            <tr>
+              <td><strong>Продление договора</strong></td>
+              <td>Продление аренды на новый срок</td>
+              <td class="arp-price-val">от 10 000 ₽</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="arp-price-note">Указанные цены являются ориентировочными и не являются публичной офертой. Итоговая стоимость зависит от региона, помещения и объёма сопровождения. Госпошлина и услуги нотариуса оплачиваются отдельно.</p>
+    </section>
+
+    <!-- Документы -->
+    <section class="arp-section" id="ur-docs">
+      <h2>Какие документы нужны</h2>
+
+      <div class="arp-grid-2">
+        <div class="arp-card">
+          <h3>Для регистрации ООО</h3>
+          <ul class="arp-check-list">
+            <li>Паспортные данные учредителя и директора</li>
+            <li>ИНН (если есть)</li>
+            <li>Устав ООО</li>
+            <li>Заявление по форме Р11001</li>
+            <li>Решение или протокол о создании</li>
+          </ul>
+        </div>
+        <div class="arp-card">
+          <h3>Для действующей компании</h3>
+          <ul class="arp-check-list">
+            <li>Наименование и ИНН компании</li>
+            <li>Паспортные данные руководителя</li>
+            <li>Действующий адрес и инспекция</li>
+            <li>Заявление о смене адреса (готовим мы)</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="arp-legal-note">Нотариальная доверенность на подачу документов оформляется при необходимости — поможем организовать.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="arp-section" id="ur-faq">
+      <h2>Частые вопросы</h2>
+
+      <div class="arp-faq-list">
+        <details>
+          <summary>Можно ли зарегистрировать ООО на юридический адрес без помещения?</summary>
+          <div class="arp-faq-answer">
+            <p>Формально можно, но такие «бумажные» адреса ФНС проверяет особенно пристально: возможен отказ в регистрации или запись о недостоверности сведений. Мы предоставляем адрес только в реальном помещении партнёра — с договором аренды и гарантийным письмом.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Что входит в пакет документов?</summary>
+          <div class="arp-faq-answer">
+            <p>Договор аренды, гарантийное письмо от собственника, копии правоустанавливающих документов, акт приёма-передачи. Этого достаточно для подачи в ФНС и открытия расчётного счёта.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>На какой срок предоставляется адрес?</summary>
+          <div class="arp-faq-answer">
+            <p>Стандартно — на 11 месяцев с возможностью продления. Продление оформляем без повторного сбора документов.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>В каких регионах вы работаете?</summary>
+          <div class="arp-faq-answer">
+            <p>Санкт-Петербург (весь город), Ленинградская область (вся область) и г. Приозерск. В Приозерске есть офисы — два кабинета под сдачу.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Можно ли сменить юридический адрес действующей компании?</summary>
+          <div class="arp-faq-answer">
+            <p>Да. Подготовим заявление, документы и подадим их в налоговую. Это актуально при переезде, смене инспекции или если по текущему адресу внесена запись о недостоверности.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Эксперт -->
+    <section class="arp-section" id="ur-expert">
+      <div class="arp-expert">
+        <img
+          class="arp-expert-photo"
+          src="https://elc-spb.ru/upload/iblock/e7f/byez26db3x14ooxfty8pi8b4yxp9rno4.png"
+          alt="Денис Калмышов — адвокат Экспертной Юридической Коллегии"
+          width="132"
+          height="132"
+          loading="lazy"
+        >
+        <div>
+          <div class="arp-expert-label">Текст проверил</div>
+          <p class="arp-expert-name">Денис Калмышов</p>
+          <p class="arp-expert-role">
+            Адвокат, соучредитель и заместитель председателя Коллегии адвокатов «Советник»
+          </p>
+          <p class="arp-expert-text">Материал проверен на соответствие требованиям законодательства о государственной регистрации юридических лиц. Информация на странице носит справочный характер и не является индивидуальной юридической консультацией.</p>
+        </div>
+      </div>
+
+      <p class="arp-legal-note">Информация на странице актуальна на дату публикации и может быть обновлена при изменении законодательства или практики.</p>
+    </section>
+
+  </div>
+</div>
+
+<!-- Микроразметка FAQ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Можно ли зарегистрировать ООО на юридический адрес без помещения?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Формально можно, но такие «бумажные» адреса ФНС проверяет особенно пристально: возможен отказ в регистрации или запись о недостоверности сведений. Мы предоставляем адрес только в реальном помещении партнёра — с договором аренды и гарантийным письмом."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что входит в пакет документов на юридический адрес?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Договор аренды, гарантийное письмо от собственника, копии правоустанавливающих документов, акт приёма-передачи."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "На какой срок предоставляется юридический адрес?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Стандартно — на 11 месяцев с возможностью продления. Продление оформляем без повторного сбора документов."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "В каких регионах вы предоставляете юридический адрес?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Санкт-Петербург (весь город), Ленинградская область (вся область) и г. Приозерск. В Приозерске есть офисы — два кабинета под сдачу."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли сменить юридический адрес действующей компании?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Подготовим заявление, документы и подадим их в налоговую. Это актуально при переезде, смене инспекции или если по текущему адресу внесена запись о недостоверности."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Микроразметка услуги -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Юридический адрес в Санкт-Петербурге и Ленинградской области",
+  "serviceType": "Предоставление юридического адреса",
+  "url": "https://elc-spb.ru/juruslugi-jurlicam/yuridicheskiy-adres/",
+  "provider": {
+    "@type": "LegalService",
+    "name": "Экспертная Юридическая Коллегия",
+    "url": "https://elc-spb.ru/",
+    "telephone": "+7 (911) 924-03-26",
+    "email": "elcexpert@yandex.ru",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Санкт-Петербург",
+      "streetAddress": "Левашовский пр-т, 12",
+      "addressCountry": "RU"
+    },
+    "openingHours": ["Mo-Fr 10:00-19:00"]
+  },
+  "areaServed": ["Санкт-Петербург", "Ленинградская область", "Приозерск"],
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Юридический адрес в Санкт-Петербурге (11 мес.)",
+      "description": "Цена от 15 000 руб.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "15000",
+        "priceCurrency": "RUB"
+      },
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Юридический адрес в Ленинградской области (11 мес.)",
+      "description": "Цена от 12 000 руб.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "12000",
+        "priceCurrency": "RUB"
+      },
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Юридический адрес в Приозерске (офис, два кабинета)",
+      "description": "Цена от 12 000 руб.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "12000",
+        "priceCurrency": "RUB"
+      },
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Смена юридического адреса",
+      "description": "Цена от 15 000 руб.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "15000",
+        "priceCurrency": "RUB"
+      },
+      "availability": "https://schema.org/InStock"
+    }
+  ]
+}
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6b71b199bc24341',t:'MTc5NzUyMjg2MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6b71b199bc24341',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
